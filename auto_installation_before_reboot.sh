@@ -122,7 +122,7 @@ function install_pacman_dependencies() {
 }
 
 function add_user_and_groups() {
-  useradd -m "$USER"
+  useradd -m -G wheel "$USER" # polkit запрашивает пароль администратора из группы wheel
   passwd "$USER"
   sed -i "/root ALL=(ALL:ALL) ALL/a $USER ALL=(ALL:ALL) ALL" /etc/sudoers
   passwd #пароль для рута
