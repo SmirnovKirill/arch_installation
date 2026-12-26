@@ -24,7 +24,7 @@ setxkbmap -model pc105 -layout us,ru -option grp:alt_shift_toggle
 pcmanfm .
 ffmpeg -i ~/in.mkv -map 0:v -map 0:a -map 0:s -vcodec copy -acodec aac -b:a 384k -scodec copy ~/out.mkv
 ffmpeg -i ~/in.mp3 -map 0:a -acodec copy -map_metadata -1 ~/out.mp3
-/opt/AmneziaVPN/client/AmneziaVPN.sh &
+throne &
 sudo systemctl restart dnsmasq
 sudo systemctl restart nftables
 sudo pacman -S archlinux-keyring

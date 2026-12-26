@@ -2,6 +2,7 @@ xinput disable "MSFT0001:00 06CB:7E7E Touchpad" #домашний ноут
 xinput disable "Elan Touchpad" #рабочий ноут
 lxpanel &
 lxqt-notificationd &
+lxqt-policykit-agent &
 udiskie --tray &
 pcmanfm --desktop &
 nm-applet &
@@ -9,6 +10,6 @@ mattermost-desktop &
 workrave &
 openambit &
 bluetoothctl power on
-/opt/AmneziaVPN/client/AmneziaVPN.sh &
+throne -tray &
 /opt/cisco/anyconnect/bin/vpnui &
 blueman-applet &

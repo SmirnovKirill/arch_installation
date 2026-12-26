@@ -64,8 +64,6 @@ install_idea_reset
 
 sudo -u "$USER" cp "$ARCH_INSTALL_USB/maven/settings.xml" "/home/$USER/.m2/settings.xml"
 
-cp "$ARCH_INSTALL_USB/amnezia_configs/"* "/tmp/"
-
 configure_network
 
 log_info "Нажми любую клавишу после того как подключишь вайфай"

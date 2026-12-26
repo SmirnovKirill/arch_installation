@@ -15,6 +15,7 @@ function install_pacman_dependencies() {
       #udiskie для автомонтирования
       #ntfs-3g чтобы ntfs можно было смотреть
       #lxqt-notificationd и libnotify для уведомлений на рабочем столе https://wiki.archlinux.org/title/Desktop_notifications
+      #lxqt-policykit для графического запроса прав в Openbox при включении TUN в Throne
       #imagemagick для скриншотов
       #xarchiver для интеграции с pcmanfm
       #inetutils всякие ping, traceroute, telnet и тд
@@ -47,6 +48,7 @@ function install_pacman_dependencies() {
         ntfs-3g \
         lxpanel \
         lxqt-notificationd \
+        lxqt-policykit \
         libnotify \
         papirus-icon-theme \
         imagemagick \
@@ -141,7 +143,7 @@ function install_aur_dependencies() {
       google-chrome \
       zoom \
       acpilight \
-      amneziavpn-bin \
+      throne \
       cisco-secure-client \
       downgrade \
       intellij-idea-ultimate-edition

@@ -59,7 +59,7 @@ Plugin {
             id=/home/$USER/Desktop/transmission.desktop
         }
         Button {
-            id=/home/$USER/Desktop/amnezia.desktop
+            id=/home/$USER/Desktop/throne.desktop
         }
         Button {
             id=/home/$USER/Desktop/anyconnect.desktop
