@@ -139,7 +139,7 @@ function install_aur_dependencies() {
       woeusb-ng \
       adr-tools \
       postman-bin \
-      codex-desktop-linux \
+      codex-desktop-git \
       tilt-bin \
       google-chrome \
       zoom \
