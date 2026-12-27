@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Codex Desktop
+Exec=/usr/bin/codex-desktop %u
+Icon=codex-desktop
+Type=Application
+Terminal=false
+StartupWMClass=codex-desktop
